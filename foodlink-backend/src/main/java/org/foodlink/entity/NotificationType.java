@@ -1,0 +1,13 @@
+package org.foodlink.entity;
+
+public enum NotificationType {
+    DONATION_CREATED,
+    REQUEST_RECEIVED,
+    REQUEST_ACCEPTED,
+    REQUEST_REJECTED,
+    PICKUP_ASSIGNED,
+    PICKUP_STATUS_UPDATED,
+    DONATION_COMPLETED,
+    DONATION_EXPIRED,
+    SYSTEM
+}
